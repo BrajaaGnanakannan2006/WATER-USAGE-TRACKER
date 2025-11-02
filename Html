@@ -1,0 +1,23 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Water Usage Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>💧 Water Usage Tracker</h1>
+    <form id="usageForm">
+      <label>Shower (liters): <input type="number" id="shower" min="0" /></label>
+      <label>Washing Dishes (liters): <input type="number" id="dishes" min="0" /></label>
+      <label>Laundry (liters): <input type="number" id="laundry" min="0" /></label>
+      <label>Drinking (liters): <input type="number" id="drinking" min="0" /></label>
+      <button type="button" onclick="calculateUsage()">Calculate Total</button>
+    </form>
+    <div id="result"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

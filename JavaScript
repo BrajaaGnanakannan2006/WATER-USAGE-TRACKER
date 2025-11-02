@@ -1,0 +1,11 @@
+ // script.js
+function calculateUsage() {
+  const shower = parseFloat(document.getElementById("shower").value) || 0;
+  const dishes = parseFloat(document.getElementById("dishes").value) || 0;
+  const laundry = parseFloat(document.getElementById("laundry").value) || 0;
+  const drinking = parseFloat(document.getElementById("drinking").value) || 0;
+
+  const total = shower + dishes + laundry + drinking;
+
+  document.getElementById("result").innerText = `Total Water Used: ${total} liters`;
+}
